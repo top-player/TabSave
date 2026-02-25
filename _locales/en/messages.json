@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "Batch save all tabs in the current window to bookmarks with one click"
+  },
+  "tabCount": {
+    "message": "$count$ tabs",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Tabs in Current Window"
+  },
+  "sectionFolder": {
+    "message": "Save to Bookmark Folder"
+  },
+  "folderPlaceholder": {
+    "message": "-- Select a target folder --"
+  },
+  "loadingFolders": {
+    "message": "Loading bookmark folders..."
+  },
+  "newFolder": {
+    "message": "+ New Folder"
+  },
+  "cancelNewFolder": {
+    "message": "- Cancel New Folder"
+  },
+  "newFolderInput": {
+    "message": "Enter new folder name"
+  },
+  "parentFolder": {
+    "message": "Select parent folder"
+  },
+  "parentFolderRoot": {
+    "message": "Bookmarks Bar (root)"
+  },
+  "newFolderHint": {
+    "message": "Leave parent empty to create in Bookmarks Bar root"
+  },
+  "dupFound": {
+    "message": "Duplicate Bookmarks Found"
+  },
+  "dupSkip": {
+    "message": "Skip duplicates"
+  },
+  "dupOverwrite": {
+    "message": "Overwrite (update title)"
+  },
+  "saveBtn": {
+    "message": "Save All Tabs"
+  },
+  "saving": {
+    "message": "Saving..."
+  },
+  "noTabs": {
+    "message": "No tabs to save"
+  },
+  "loading": {
+    "message": "Loading..."
+  },
+  "noTitle": {
+    "message": "(Untitled)"
+  },
+  "resultSaved": {
+    "message": "Saved $count$ bookmarks",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "Updated $count$ existing bookmarks",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "Skipped $count$ duplicates",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "No tabs to save"
+  },
+  "errorNoName": {
+    "message": "Please enter a new folder name"
+  },
+  "errorNoFolder": {
+    "message": "Please select a target bookmark folder"
+  },
+  "errorSaveFailed": {
+    "message": "Save failed: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

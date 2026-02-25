@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "一键将当前窗口所有标签页批量保存到书签"
+  },
+  "tabCount": {
+    "message": "$count$ 个标签",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "当前窗口标签页"
+  },
+  "sectionFolder": {
+    "message": "保存到书签文件夹"
+  },
+  "folderPlaceholder": {
+    "message": "-- 请选择目标文件夹 --"
+  },
+  "loadingFolders": {
+    "message": "加载书签文件夹..."
+  },
+  "newFolder": {
+    "message": "+ 新建文件夹"
+  },
+  "cancelNewFolder": {
+    "message": "- 取消新建文件夹"
+  },
+  "newFolderInput": {
+    "message": "输入新文件夹名称"
+  },
+  "parentFolder": {
+    "message": "选择父文件夹"
+  },
+  "parentFolderRoot": {
+    "message": "书签栏根目录"
+  },
+  "newFolderHint": {
+    "message": "留空父文件夹将在书签栏根目录创建"
+  },
+  "dupFound": {
+    "message": "发现重复书签"
+  },
+  "dupSkip": {
+    "message": "跳过重复项"
+  },
+  "dupOverwrite": {
+    "message": "覆盖（更新标题）"
+  },
+  "saveBtn": {
+    "message": "保存所有标签页"
+  },
+  "saving": {
+    "message": "保存中..."
+  },
+  "noTabs": {
+    "message": "没有可保存的标签页"
+  },
+  "loading": {
+    "message": "加载中..."
+  },
+  "noTitle": {
+    "message": "（无标题）"
+  },
+  "resultSaved": {
+    "message": "已保存 $count$ 个书签",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "更新 $count$ 个已有书签",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "跳过 $count$ 个重复",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": "，"
+  },
+  "resultNone": {
+    "message": "没有需要保存的标签页"
+  },
+  "errorNoName": {
+    "message": "请输入新文件夹名称"
+  },
+  "errorNoFolder": {
+    "message": "请选择目标书签文件夹"
+  },
+  "errorSaveFailed": {
+    "message": "保存失败：$error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

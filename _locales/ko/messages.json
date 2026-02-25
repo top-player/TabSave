@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "현재 창의 모든 탭을 북마크에 한 번에 저장"
+  },
+  "tabCount": {
+    "message": "탭 $count$개",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "현재 창의 탭"
+  },
+  "sectionFolder": {
+    "message": "북마크 폴더에 저장"
+  },
+  "folderPlaceholder": {
+    "message": "-- 대상 폴더 선택 --"
+  },
+  "loadingFolders": {
+    "message": "북마크 폴더 로딩 중..."
+  },
+  "newFolder": {
+    "message": "+ 새 폴더"
+  },
+  "cancelNewFolder": {
+    "message": "- 새 폴더 취소"
+  },
+  "newFolderInput": {
+    "message": "새 폴더 이름 입력"
+  },
+  "parentFolder": {
+    "message": "상위 폴더 선택"
+  },
+  "parentFolderRoot": {
+    "message": "북마크바 (루트)"
+  },
+  "newFolderHint": {
+    "message": "상위 폴더를 비워두면 북마크바 루트에 생성됩니다"
+  },
+  "dupFound": {
+    "message": "중복 북마크 발견"
+  },
+  "dupSkip": {
+    "message": "중복 건너뛰기"
+  },
+  "dupOverwrite": {
+    "message": "덮어쓰기 (제목 업데이트)"
+  },
+  "saveBtn": {
+    "message": "모든 탭 저장"
+  },
+  "saving": {
+    "message": "저장 중..."
+  },
+  "noTabs": {
+    "message": "저장할 탭이 없습니다"
+  },
+  "loading": {
+    "message": "로딩 중..."
+  },
+  "noTitle": {
+    "message": "(제목 없음)"
+  },
+  "resultSaved": {
+    "message": "북마크 $count$개 저장됨",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "기존 북마크 $count$개 업데이트됨",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "중복 $count$개 건너뜀",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "저장할 탭이 없습니다"
+  },
+  "errorNoName": {
+    "message": "새 폴더 이름을 입력해주세요"
+  },
+  "errorNoFolder": {
+    "message": "대상 북마크 폴더를 선택해주세요"
+  },
+  "errorSaveFailed": {
+    "message": "저장 실패: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

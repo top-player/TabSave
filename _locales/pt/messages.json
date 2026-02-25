@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "Salvar todas as abas da janela atual nos favoritos com um clique"
+  },
+  "tabCount": {
+    "message": "$count$ abas",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Abas da janela atual"
+  },
+  "sectionFolder": {
+    "message": "Salvar na pasta de favoritos"
+  },
+  "folderPlaceholder": {
+    "message": "-- Selecionar pasta de destino --"
+  },
+  "loadingFolders": {
+    "message": "Carregando pastas de favoritos..."
+  },
+  "newFolder": {
+    "message": "+ Nova pasta"
+  },
+  "cancelNewFolder": {
+    "message": "- Cancelar nova pasta"
+  },
+  "newFolderInput": {
+    "message": "Digite o nome da nova pasta"
+  },
+  "parentFolder": {
+    "message": "Selecionar pasta principal"
+  },
+  "parentFolderRoot": {
+    "message": "Barra de favoritos (raiz)"
+  },
+  "newFolderHint": {
+    "message": "Deixe a pasta principal vazia para criar na raiz da barra de favoritos"
+  },
+  "dupFound": {
+    "message": "Favoritos duplicados encontrados"
+  },
+  "dupSkip": {
+    "message": "Ignorar duplicados"
+  },
+  "dupOverwrite": {
+    "message": "Sobrescrever (atualizar título)"
+  },
+  "saveBtn": {
+    "message": "Salvar todas as abas"
+  },
+  "saving": {
+    "message": "Salvando..."
+  },
+  "noTabs": {
+    "message": "Nenhuma aba para salvar"
+  },
+  "loading": {
+    "message": "Carregando..."
+  },
+  "noTitle": {
+    "message": "(Sem título)"
+  },
+  "resultSaved": {
+    "message": "$count$ favoritos salvos",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "$count$ favoritos existentes atualizados",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "$count$ duplicados ignorados",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "Nenhuma aba para salvar"
+  },
+  "errorNoName": {
+    "message": "Por favor, digite um nome para a nova pasta"
+  },
+  "errorNoFolder": {
+    "message": "Por favor, selecione uma pasta de favoritos de destino"
+  },
+  "errorSaveFailed": {
+    "message": "Falha ao salvar: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "Alle Tabs im aktuellen Fenster mit einem Klick als Lesezeichen speichern"
+  },
+  "tabCount": {
+    "message": "$count$ Tabs",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Tabs im aktuellen Fenster"
+  },
+  "sectionFolder": {
+    "message": "In Lesezeichenordner speichern"
+  },
+  "folderPlaceholder": {
+    "message": "-- Zielordner auswählen --"
+  },
+  "loadingFolders": {
+    "message": "Lesezeichenordner werden geladen..."
+  },
+  "newFolder": {
+    "message": "+ Neuer Ordner"
+  },
+  "cancelNewFolder": {
+    "message": "- Neuen Ordner abbrechen"
+  },
+  "newFolderInput": {
+    "message": "Neuen Ordnernamen eingeben"
+  },
+  "parentFolder": {
+    "message": "Übergeordneten Ordner auswählen"
+  },
+  "parentFolderRoot": {
+    "message": "Lesezeichenleiste (Stammverzeichnis)"
+  },
+  "newFolderHint": {
+    "message": "Übergeordneten Ordner leer lassen, um im Stammverzeichnis der Lesezeichenleiste zu erstellen"
+  },
+  "dupFound": {
+    "message": "Doppelte Lesezeichen gefunden"
+  },
+  "dupSkip": {
+    "message": "Duplikate überspringen"
+  },
+  "dupOverwrite": {
+    "message": "Überschreiben (Titel aktualisieren)"
+  },
+  "saveBtn": {
+    "message": "Alle Tabs speichern"
+  },
+  "saving": {
+    "message": "Wird gespeichert..."
+  },
+  "noTabs": {
+    "message": "Keine Tabs zum Speichern"
+  },
+  "loading": {
+    "message": "Wird geladen..."
+  },
+  "noTitle": {
+    "message": "(Ohne Titel)"
+  },
+  "resultSaved": {
+    "message": "$count$ Lesezeichen gespeichert",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "$count$ vorhandene Lesezeichen aktualisiert",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "$count$ Duplikate übersprungen",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "Keine Tabs zum Speichern"
+  },
+  "errorNoName": {
+    "message": "Bitte geben Sie einen neuen Ordnernamen ein"
+  },
+  "errorNoFolder": {
+    "message": "Bitte wählen Sie einen Ziel-Lesezeichenordner"
+  },
+  "errorSaveFailed": {
+    "message": "Speichern fehlgeschlagen: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

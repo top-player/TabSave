@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "ワンクリックで現在のウィンドウの全タブをブックマークに一括保存"
+  },
+  "tabCount": {
+    "message": "$count$ 個のタブ",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "現在のウィンドウのタブ"
+  },
+  "sectionFolder": {
+    "message": "ブックマークフォルダに保存"
+  },
+  "folderPlaceholder": {
+    "message": "-- 保存先フォルダを選択 --"
+  },
+  "loadingFolders": {
+    "message": "ブックマークフォルダを読み込み中..."
+  },
+  "newFolder": {
+    "message": "+ 新規フォルダ"
+  },
+  "cancelNewFolder": {
+    "message": "- 新規フォルダをキャンセル"
+  },
+  "newFolderInput": {
+    "message": "新しいフォルダ名を入力"
+  },
+  "parentFolder": {
+    "message": "親フォルダを選択"
+  },
+  "parentFolderRoot": {
+    "message": "ブックマークバー（ルート）"
+  },
+  "newFolderHint": {
+    "message": "親フォルダを空にするとブックマークバーのルートに作成されます"
+  },
+  "dupFound": {
+    "message": "重複するブックマークが見つかりました"
+  },
+  "dupSkip": {
+    "message": "重複をスキップ"
+  },
+  "dupOverwrite": {
+    "message": "上書き（タイトルを更新）"
+  },
+  "saveBtn": {
+    "message": "すべてのタブを保存"
+  },
+  "saving": {
+    "message": "保存中..."
+  },
+  "noTabs": {
+    "message": "保存できるタブがありません"
+  },
+  "loading": {
+    "message": "読み込み中..."
+  },
+  "noTitle": {
+    "message": "（タイトルなし）"
+  },
+  "resultSaved": {
+    "message": "$count$ 件のブックマークを保存しました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "$count$ 件の既存ブックマークを更新しました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "$count$ 件の重複をスキップしました",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": "、"
+  },
+  "resultNone": {
+    "message": "保存するタブがありません"
+  },
+  "errorNoName": {
+    "message": "新しいフォルダ名を入力してください"
+  },
+  "errorNoFolder": {
+    "message": "保存先のブックマークフォルダを選択してください"
+  },
+  "errorSaveFailed": {
+    "message": "保存に失敗しました：$error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

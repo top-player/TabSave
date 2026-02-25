@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "Guardar todas las pestañas de la ventana actual en marcadores con un solo clic"
+  },
+  "tabCount": {
+    "message": "$count$ pestañas",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Pestañas de la ventana actual"
+  },
+  "sectionFolder": {
+    "message": "Guardar en carpeta de marcadores"
+  },
+  "folderPlaceholder": {
+    "message": "-- Seleccionar carpeta de destino --"
+  },
+  "loadingFolders": {
+    "message": "Cargando carpetas de marcadores..."
+  },
+  "newFolder": {
+    "message": "+ Nueva carpeta"
+  },
+  "cancelNewFolder": {
+    "message": "- Cancelar nueva carpeta"
+  },
+  "newFolderInput": {
+    "message": "Introducir nombre de la nueva carpeta"
+  },
+  "parentFolder": {
+    "message": "Seleccionar carpeta principal"
+  },
+  "parentFolderRoot": {
+    "message": "Barra de marcadores (raíz)"
+  },
+  "newFolderHint": {
+    "message": "Dejar la carpeta principal vacía para crear en la raíz de la barra de marcadores"
+  },
+  "dupFound": {
+    "message": "Marcadores duplicados encontrados"
+  },
+  "dupSkip": {
+    "message": "Omitir duplicados"
+  },
+  "dupOverwrite": {
+    "message": "Sobrescribir (actualizar título)"
+  },
+  "saveBtn": {
+    "message": "Guardar todas las pestañas"
+  },
+  "saving": {
+    "message": "Guardando..."
+  },
+  "noTabs": {
+    "message": "No hay pestañas para guardar"
+  },
+  "loading": {
+    "message": "Cargando..."
+  },
+  "noTitle": {
+    "message": "(Sin título)"
+  },
+  "resultSaved": {
+    "message": "$count$ marcadores guardados",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "$count$ marcadores existentes actualizados",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "$count$ duplicados omitidos",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "No hay pestañas para guardar"
+  },
+  "errorNoName": {
+    "message": "Por favor, introduzca un nombre para la nueva carpeta"
+  },
+  "errorNoFolder": {
+    "message": "Por favor, seleccione una carpeta de marcadores de destino"
+  },
+  "errorSaveFailed": {
+    "message": "Error al guardar: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

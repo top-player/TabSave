@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "Сохранить все вкладки текущего окна в закладки одним кликом"
+  },
+  "tabCount": {
+    "message": "$count$ вкладок",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Вкладки текущего окна"
+  },
+  "sectionFolder": {
+    "message": "Сохранить в папку закладок"
+  },
+  "folderPlaceholder": {
+    "message": "-- Выберите целевую папку --"
+  },
+  "loadingFolders": {
+    "message": "Загрузка папок закладок..."
+  },
+  "newFolder": {
+    "message": "+ Новая папка"
+  },
+  "cancelNewFolder": {
+    "message": "- Отменить новую папку"
+  },
+  "newFolderInput": {
+    "message": "Введите имя новой папки"
+  },
+  "parentFolder": {
+    "message": "Выберите родительскую папку"
+  },
+  "parentFolderRoot": {
+    "message": "Панель закладок (корень)"
+  },
+  "newFolderHint": {
+    "message": "Оставьте родительскую папку пустой, чтобы создать в корне панели закладок"
+  },
+  "dupFound": {
+    "message": "Найдены дублирующиеся закладки"
+  },
+  "dupSkip": {
+    "message": "Пропустить дубликаты"
+  },
+  "dupOverwrite": {
+    "message": "Перезаписать (обновить заголовок)"
+  },
+  "saveBtn": {
+    "message": "Сохранить все вкладки"
+  },
+  "saving": {
+    "message": "Сохранение..."
+  },
+  "noTabs": {
+    "message": "Нет вкладок для сохранения"
+  },
+  "loading": {
+    "message": "Загрузка..."
+  },
+  "noTitle": {
+    "message": "(Без заголовка)"
+  },
+  "resultSaved": {
+    "message": "Сохранено $count$ закладок",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "Обновлено $count$ существующих закладок",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "Пропущено $count$ дубликатов",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "Нет вкладок для сохранения"
+  },
+  "errorNoName": {
+    "message": "Пожалуйста, введите имя новой папки"
+  },
+  "errorNoFolder": {
+    "message": "Пожалуйста, выберите целевую папку закладок"
+  },
+  "errorSaveFailed": {
+    "message": "Ошибка сохранения: $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "extName": {
+    "message": "TabSave"
+  },
+  "extDescription": {
+    "message": "Enregistrer tous les onglets de la fenêtre actuelle dans les favoris en un clic"
+  },
+  "tabCount": {
+    "message": "$count$ onglets",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "sectionTabs": {
+    "message": "Onglets de la fenêtre actuelle"
+  },
+  "sectionFolder": {
+    "message": "Enregistrer dans le dossier de favoris"
+  },
+  "folderPlaceholder": {
+    "message": "-- Sélectionner un dossier cible --"
+  },
+  "loadingFolders": {
+    "message": "Chargement des dossiers de favoris..."
+  },
+  "newFolder": {
+    "message": "+ Nouveau dossier"
+  },
+  "cancelNewFolder": {
+    "message": "- Annuler le nouveau dossier"
+  },
+  "newFolderInput": {
+    "message": "Entrer le nom du nouveau dossier"
+  },
+  "parentFolder": {
+    "message": "Sélectionner le dossier parent"
+  },
+  "parentFolderRoot": {
+    "message": "Barre de favoris (racine)"
+  },
+  "newFolderHint": {
+    "message": "Laisser le dossier parent vide pour créer à la racine de la barre de favoris"
+  },
+  "dupFound": {
+    "message": "Favoris en double détectés"
+  },
+  "dupSkip": {
+    "message": "Ignorer les doublons"
+  },
+  "dupOverwrite": {
+    "message": "Écraser (mettre à jour le titre)"
+  },
+  "saveBtn": {
+    "message": "Enregistrer tous les onglets"
+  },
+  "saving": {
+    "message": "Enregistrement..."
+  },
+  "noTabs": {
+    "message": "Aucun onglet à enregistrer"
+  },
+  "loading": {
+    "message": "Chargement..."
+  },
+  "noTitle": {
+    "message": "(Sans titre)"
+  },
+  "resultSaved": {
+    "message": "$count$ favoris enregistrés",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultUpdated": {
+    "message": "$count$ favoris existants mis à jour",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultSkipped": {
+    "message": "$count$ doublons ignorés",
+    "placeholders": { "count": { "content": "$1" } }
+  },
+  "resultJoiner": {
+    "message": ", "
+  },
+  "resultNone": {
+    "message": "Aucun onglet à enregistrer"
+  },
+  "errorNoName": {
+    "message": "Veuillez entrer un nom de dossier"
+  },
+  "errorNoFolder": {
+    "message": "Veuillez sélectionner un dossier de favoris cible"
+  },
+  "errorSaveFailed": {
+    "message": "Échec de l'enregistrement : $error$",
+    "placeholders": { "error": { "content": "$1" } }
+  }
+}
